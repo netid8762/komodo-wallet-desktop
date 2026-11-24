@@ -1334,7 +1334,8 @@ namespace atomic_dex
             return;
         }
 
-        if (std::stof(price) < 0.00000001) // trade_preimage::PriceTooLow
+        // safe_float, not std::stof: std::stof follows the C locale and reads "0.5" as 0 under a decimal-comma locale.
+        if (safe_float(price) < t_float_50("0.00000001")) // trade_preimage::PriceTooLow
         {
             SPDLOG_WARN("price < 0.00000001 in trading_page::determine_fees called by: {} ({}:{})", location.function_name(), location.file_name(), location.line());
             return;

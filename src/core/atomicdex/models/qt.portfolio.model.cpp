@@ -41,22 +41,18 @@ namespace atomic_dex
         m_model_proxy->setFilterCaseSensitivity(Qt::CaseInsensitive);
     }
 
+    // KDF and the price services write numbers with a '.' decimal separator. std::stod reads the separator from
+    // the C locale (LC_NUMERIC), which follows the system language on Linux and macOS, so under a locale with a
+    // decimal comma it stopped at the '.' and kept only the integer part (1.623 became 1, 0.5 became 0).
+    // safe_float parses independently of the locale, and t_float_50::str formats with a '.' as well.
     QString format_to_precision(const std::string& raw_val, int precision) {
         if (raw_val.empty()) return QString::fromStdString("0." + std::string(precision, '0'));
-        try {
-            double val = std::stod(raw_val);
-            std::stringstream stream;
-            stream << std::fixed << std::setprecision(precision) << val;
-            return QString::fromStdString(stream.str());
-        } catch (...) {
-            return QString::fromStdString(raw_val);
-        }
+        return QString::fromStdString(safe_float(raw_val).str(precision, std::ios_base::fixed));
     }
 
     double safe_string_to_double(const std::string& str) {
         if (str.empty()) return 0.0;
-        try { return std::stod(str); }
-        catch (...) { return 0.0; }
+        return safe_float(str).convert_to<double>();
     }
 
     void

@@ -378,7 +378,9 @@ namespace atomic_dex
             {
                 return "1";
             }
-            return std::to_string(m_other_fiats_rates->at("rates").at(fiat).get<double>());
+            // Not std::to_string: it follows the C locale and writes "0,920000" under a decimal-comma locale, which
+            // the QML side's parseFloat reads as 0. Six decimals, as std::to_string gave.
+            return t_float_50(m_other_fiats_rates->at("rates").at(fiat).get<double>()).str(6, std::ios_base::fixed);
         }
         return "0";
     }

@@ -791,7 +791,9 @@ namespace atomic_dex
                 else if (coin_info.coin_type == CoinType::TENDERMINTTOKEN or coin_info.coin_type == CoinType::TENDERMINT)
                 {
                     withdraw_req.fees->type = "CosmosGas";
-                    withdraw_req.fees->cosmos_gas_price = std::stod(json_fees.at("gas_price").get<std::string>());
+                    // safe_float, not std::stod: std::stod follows the C locale and reads "0.025" as 0 under a
+                    // decimal-comma locale.
+                    withdraw_req.fees->cosmos_gas_price = safe_float(json_fees.at("gas_price").get<std::string>()).convert_to<double>();
                 }
                 else if (coin_info.has_parent_fees_ticker)
                 {

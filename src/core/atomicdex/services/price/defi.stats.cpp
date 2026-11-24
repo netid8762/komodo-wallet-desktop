@@ -18,6 +18,7 @@
 #include "atomicdex/services/price/komodo_prices/komodo.prices.provider.hpp"
 #include "atomicdex/pages/qt.settings.page.hpp"
 #include "atomicdex/services/price/global.provider.hpp"
+#include "atomicdex/utilities/safe.float.hpp"
 
 //! Constructor
 namespace atomic_dex
@@ -155,7 +156,9 @@ namespace atomic_dex
             auto volume_node = defi_stats_volumes["volumes"][ticker]["ALL"]["trade_volume_usd"];
             if (volume_node.is_number())
             {
-                volume_24h_usd = std::to_string(volume_node.get<double>());
+                // Not std::to_string: it follows the C locale and writes a decimal comma under such a locale, which
+                // the QML side's parseFloat cuts off. Six decimals, as std::to_string gave.
+                volume_24h_usd = t_float_50(volume_node.get<double>()).str(6, std::ios_base::fixed);
                 //SPDLOG_INFO("{} volume usd: {}", ticker, volume_24h_usd);
             }
             else if (volume_node.is_null()) 
@@ -172,7 +175,9 @@ namespace atomic_dex
             auto volume_node = defi_stats_volumes["volumes"][ticker_reversed]["ALL"]["trade_volume_usd"];
             if (volume_node.is_number())
             {
-                volume_24h_usd = std::to_string(volume_node.get<double>());
+                // Not std::to_string: it follows the C locale and writes a decimal comma under such a locale, which
+                // the QML side's parseFloat cuts off. Six decimals, as std::to_string gave.
+                volume_24h_usd = t_float_50(volume_node.get<double>()).str(6, std::ios_base::fixed);
                 //SPDLOG_INFO("{} volume usd: {}", ticker_reversed, volume_24h_usd);
             }
             else if (volume_node.is_null()) 
