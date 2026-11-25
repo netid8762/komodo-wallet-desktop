@@ -215,9 +215,9 @@ namespace atomic_dex
         }
         case FormattedOrderbookQtyRole:
         {
-            if (order_item.base_max_volume.empty()) return "0.0000";
+            if (order_item.base_max_volume.empty()) return "0.000000";
             double val = safe_float(order_item.base_max_volume).convert_to<double>();
-            return QString::number(val, 'f', 4);
+            return QString::number(val, 'f', 6);
         }
         case FormattedOrderbookTotalRole:
         {
