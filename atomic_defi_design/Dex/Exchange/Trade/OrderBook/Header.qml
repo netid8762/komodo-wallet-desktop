@@ -12,7 +12,7 @@ Row
 
     Dex.Text
     {
-        width: parent.width * 0.30
+        width: parent.width * 0.32
         verticalAlignment: Text.AlignVCenter
         horizontalAlignment: Text.AlignRight
         text: qsTr("Price") + " (" + atomic_qt_utilities.retrieve_main_ticker(right_ticker) + ")"
@@ -26,7 +26,7 @@ Row
 
     Dex.Text
     {
-        width: parent.width * 0.35
+        width: parent.width * 0.32
         verticalAlignment: Text.AlignVCenter
         horizontalAlignment: Text.AlignRight
         text: qsTr("Quantity") + " (" +  atomic_qt_utilities.retrieve_main_ticker(left_ticker) + ")"
@@ -40,7 +40,7 @@ Row
 
     Dex.Text
     {
-        width: parent.width * 0.30
+        width: parent.width * 0.32
         verticalAlignment: Text.AlignVCenter
         horizontalAlignment: Text.AlignRight
         text: qsTr("Total") + " (" +  atomic_qt_utilities.retrieve_main_ticker(right_ticker) + ")"

@@ -11,7 +11,7 @@ import "BestOrder/" as BestOrder
 ColumnLayout
 {
     Layout.fillWidth: true
-    Layout.maximumWidth: 350
+    Layout.maximumWidth: 390
     Layout.fillHeight: true
     spacing: 0
 
@@ -47,7 +47,7 @@ ColumnLayout
 
     Rectangle
     {
-        Layout.preferredWidth: 350
+        Layout.preferredWidth: 390
         Layout.fillHeight: true
         color: Dex.CurrentTheme.floatingBackgroundColor
         radius: 10

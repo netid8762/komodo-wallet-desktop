@@ -179,7 +179,7 @@ Item
             Dex.DexLabel
             {
                 Layout.fillHeight: true
-                Layout.minimumWidth: 100
+                Layout.minimumWidth: 110
                 Layout.alignment: Qt.AlignVCenter
                 text: model.formatted_price
                 font.family: DexTypo.fontFamily
@@ -194,7 +194,7 @@ Item
             Dex.DexLabel
             {
                 Layout.fillHeight: true
-                Layout.minimumWidth: 100
+                Layout.minimumWidth: 110
                 Layout.alignment: Qt.AlignVCenter
                 text: model.formatted_qty
                 font.family: DexTypo.fontFamily
@@ -209,7 +209,7 @@ Item
             {
                 id: total_text
                 Layout.fillHeight: true
-                Layout.minimumWidth: 100
+                Layout.minimumWidth: 110
                 Layout.fillWidth: true
                 Layout.alignment: Qt.AlignVCenter
                 font.family: DexTypo.fontFamily

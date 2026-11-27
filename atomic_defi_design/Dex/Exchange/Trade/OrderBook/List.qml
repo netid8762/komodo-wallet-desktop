@@ -7,7 +7,7 @@ import App 1.0
 Item
 {
     id: _control
-    implicitWidth: 100
+    implicitWidth: 110
     implicitHeight: 200
 
     property bool isAsk

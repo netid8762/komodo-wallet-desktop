@@ -6,7 +6,7 @@ import AtomicDEX.MarketMode 1.0
 
 QtObject {
     // See https://gs.statcounter.com/screen-resolution-stats/desktop/worldwide
-    readonly property int width: 1400
+    readonly property int width: 1440
     readonly property int height: 864
     readonly property int minimumWidth: 1400
     readonly property int minimumHeight: 864

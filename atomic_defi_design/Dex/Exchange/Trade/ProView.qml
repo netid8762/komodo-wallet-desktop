@@ -108,7 +108,7 @@ RowLayout
     Market
     {
         id: marketsOrderBook
-        Layout.preferredWidth: 350
+        Layout.preferredWidth: 390
         Layout.fillWidth: true
         Layout.fillHeight: true
         Layout.alignment: Qt.AlignTop
