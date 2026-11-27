@@ -77,8 +77,8 @@ namespace atomic_dex
         }
 
         std::string zcash_params[2] = {
-            "https://z.cash/downloads/sapling-spend.params",
-            "https://z.cash/downloads/sapling-output.params"
+            "https://download.z.cash/downloads/sapling-spend.params",
+            "https://download.z.cash/downloads/sapling-output.params"
         };
 
         for(const std::string &url: zcash_params)
