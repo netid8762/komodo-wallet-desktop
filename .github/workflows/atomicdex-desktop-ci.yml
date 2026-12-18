@@ -85,7 +85,7 @@ jobs:
             host: 'linux'
 
           - name: osx-release
-            os: macos-15-intel
+            os: macos-26-intel
             qt: '5.15.2'
             type: 'Release'
             typelc: 'release'
