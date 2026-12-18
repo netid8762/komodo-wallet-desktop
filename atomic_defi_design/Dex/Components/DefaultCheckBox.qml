@@ -17,7 +17,7 @@ CheckBox
     property color textColor: Dex.CurrentTheme.foregroundColor
     property int labelWidth: 0
 
-    font.family: Style.font_family
+    font: DexTypo.body2
 
     indicator: DefaultRectangle
     {
