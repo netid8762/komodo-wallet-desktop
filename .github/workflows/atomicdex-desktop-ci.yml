@@ -126,8 +126,8 @@ jobs:
       - name: Set env variables (MacOS)
         if: runner.os == 'macOS'
         run: |
-          echo "CXX=/usr/local/opt/llvm/bin/clang++" >> $GITHUB_ENV
-          echo "CC=/usr/local/opt/llvm/bin/clang" >> $GITHUB_ENV
+          echo "CXX=/usr/bin/clang++" >> $GITHUB_ENV
+          echo "CC=/usr/bin/clang" >> $GITHUB_ENV
           echo "CMAKE_BUILD_TYPE=${{ matrix.type }}" >> $GITHUB_ENV
           echo "VCPKG_BUILD_TYPE=${{ matrix.typelc }}" >> $GITHUB_ENV
 
@@ -239,7 +239,6 @@ jobs:
             coreutils
             gnu-getopt
             gnu-sed
-            llvm
             ninja
 
       # The runner image ships a stale apt index, so apt resolves versions the
