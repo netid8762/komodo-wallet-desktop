@@ -181,7 +181,7 @@ jobs:
           host: ${{ matrix.host }}
           dir: '${{ github.workspace }}'
           target: 'desktop'
-          modules: 'debug_info qtwebengine'
+          modules: 'qtwebengine'
           tools: 'tools_ifw'
           setup-python: 'false'
           cache: true
@@ -194,7 +194,7 @@ jobs:
           host: ${{ matrix.host }}
           dir: 'C:\'
           target: 'desktop'
-          modules: 'debug_info qtwebengine'
+          modules: 'qtwebengine'
           tools: 'tools_ifw'
           setup-python: 'false'
           cache: true
