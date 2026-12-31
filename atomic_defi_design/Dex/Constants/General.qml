@@ -225,8 +225,6 @@ QtObject {
                     return "https://evm.tao.app/token/" + coinContractAddress(ticker)
                 case "ONE":
                     return "https://explorer.harmony.one/address/" + coinContractAddress(ticker)
-                case "MOVR":
-                    return "https://moonriver.moonscan.io/token/" + coinContractAddress(ticker)
                 default:
                     return ""
             }
@@ -353,7 +351,7 @@ QtObject {
 
     function getCustomFeeType(ticker_infos)
     {
-        if (["ZHTLC", "Moonbeam", "QRC-20"].includes(ticker_infos.type)) return ""
+        if (["ZHTLC", "QRC-20"].includes(ticker_infos.type)) return ""
         if (!General.isSpecialToken(ticker_infos) && !General.isParentCoin(ticker_infos.ticker) || ["KMD"].includes(ticker_infos.ticker))
         {
             return "UTXO"
@@ -718,7 +716,6 @@ QtObject {
         if (ticker === "ONE") return !General.isParentCoinNeeded("ONE", "HRC-20")
         if (ticker === "QTUM") return !General.isParentCoinNeeded("QTUM", "QRC-20")
         if (ticker === "KCS") return !General.isParentCoinNeeded("KCS", "KRC-20")
-        if (ticker === "MOVR") return !General.isParentCoinNeeded("MOVR", "Moonriver")
         if (ticker === "IRIS") return !General.isParentCoinNeeded("IRIS", "COSMOS")
         if (ticker === "OSMO") return !General.isParentCoinNeeded("OSMO", "COSMOS")
         if (ticker === "ATOM") return !General.isParentCoinNeeded("ATOM", "COSMOS")

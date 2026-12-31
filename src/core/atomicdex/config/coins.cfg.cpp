@@ -108,14 +108,6 @@ namespace
         {
             return CoinType::Monad;
         }
-        if (coin_type == "Moonriver")
-        {
-            return CoinType::Moonriver;
-        }
-        if (coin_type == "Moonbeam")
-        {
-            return CoinType::Moonbeam;
-        }
         if (coin_type == "Plasma")
         {
             return CoinType::Plasma;
@@ -425,16 +417,6 @@ namespace atomic_dex
         case CoinType::Monad:
             cfg.has_parent_fees_ticker = true;
             cfg.fees_ticker            = "MON";
-            cfg.is_erc_family          = true;
-            break;
-        case CoinType::Moonriver:
-            cfg.has_parent_fees_ticker = true;
-            cfg.fees_ticker            = cfg.is_testnet.value_or(false) ? "MOVRT" : "MOVR";
-            cfg.is_erc_family          = true;
-            break;
-        case CoinType::Moonbeam:
-            cfg.has_parent_fees_ticker = true;
-            cfg.fees_ticker            = cfg.is_testnet.value_or(false) ? "GLMRT" : "GLMR";
             cfg.is_erc_family          = true;
             break;
         case CoinType::SmartBCH:

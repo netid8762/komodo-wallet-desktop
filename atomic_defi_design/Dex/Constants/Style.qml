@@ -211,7 +211,6 @@ QtObject {
             case 'XDC':               return dark_theme ? colorCoinDark["XDC"] : colorCoin["XDC"]
             case 'EWT':               return dark_theme ? colorCoinDark["EWT"] : colorCoin["EWT"]
             case 'Flare':             return dark_theme ? colorCoinDark["FLR"] : colorCoin["FLR"]
-            case 'Moonbeam':          return dark_theme ? colorCoinDark["GLMR"] : colorCoin["GLMR"]
             case 'Plasma':            return dark_theme ? colorCoinDark["XPL"] : colorCoin["XPL"]
             case 'QRC-20':            return dark_theme ? colorCoinDark["QTUM"] : colorCoin["QTUM"]
             case 'KRC-20':            return dark_theme ? colorCoinDark["KCS"] : colorCoin["KCS"]
@@ -220,7 +219,6 @@ QtObject {
             case 'PLG-20':            return dark_theme ? colorCoinDark["POL"] : colorCoin["POL"]
             case 'Mantle':            return dark_theme ? colorCoinDark["MNT"] : colorCoin["MNT"]
             case 'Monad':             return dark_theme ? colorCoinDark["MON"] : colorCoin["MON"]
-            case 'Moonriver':         return dark_theme ? colorCoinDark["MOVR"] : colorCoin["MOVR"]
             case 'HRC-20':            return dark_theme ? colorCoinDark["ONE"] : colorCoin["ONE"]
             case 'SmartBCH':          return dark_theme ? colorCoinDark["SBCH"] : colorCoin["SBCH"]
             case 'Optimism':          return "#BB2100"
@@ -262,14 +260,12 @@ QtObject {
             case 'EWT':               return dark_theme ? colorCoinDark["EWT"] : colorCoin["EWT"]
             case 'Flare':             return dark_theme ? colorCoinDark["FLR"] : colorCoin["FLR"]
             case 'Mantle':            return dark_theme ? colorCoinDark["MNT"] : colorCoin["MNT"]
-            case 'Moonbeam':          return dark_theme ? colorCoinDark["GLMR"] : colorCoin["GLMR"]
             case 'Plasma':            return dark_theme ? colorCoinDark["XPL"] : colorCoin["XPL"]
             case 'QRC-20':            return dark_theme ? colorCoinDark["QTUM"] : colorCoin["QTUM"]
             case 'KRC-20':            return dark_theme ? colorCoinDark["KCS"] : colorCoin["KCS"]
             case 'Smart Chain':       return dark_theme ? colorCoinDark["KMD"] : colorCoin["KMD"]
             case 'Polygon':           return dark_theme ? colorCoinDark["POL"] : colorCoin["POL"]
             case 'PLG-20':            return dark_theme ? colorCoinDark["POL"] : colorCoin["POL"]
-            case 'Moonriver':         return dark_theme ? colorCoinDark["MOVR"] : colorCoin["MOVR"]
             case 'HRC-20':            return dark_theme ? colorCoinDark["ONE"] : colorCoin["ONE"]
             case 'SmartBCH':          return dark_theme ? colorCoinDark["SBCH"] : colorCoin["SBCH"]
             case 'Optimism':          return "#BB2100"
@@ -307,14 +303,12 @@ QtObject {
                                           "EWT": "#A466FF",
                                           "FLR": "#e42058",
                                           "GLEEC": "#6438ac",
-                                          "GLMR": "#F6007C",
                                           "HYPE": "#0d3730",
                                           "QTUM": "#2E9AD0",
                                           "KCS": "#25AF90",
                                           "KMD": "#2d4f86",
                                           "MNT": "#27584c",
                                           "MON": "#6E54FF",
-                                          "MOVR": "#52CCC9",
                                           "POL": "#804EE1",
                                           "ONE": "#00BEEE",
                                           "SBCH": "#74dd54",
@@ -341,14 +335,12 @@ QtObject {
                                           "EWT": "#A466FF",
                                           "FLR": "#e42058",
                                           "GLEEC": "#6438ac",
-                                          "GLMR": "#F6007C",
                                           "HYPE": "#0d3730",
                                           "QTUM": "#2E9AD0",
                                           "KCS": "#25AF90",
                                           "KMD": "#799bd2",
                                           "MNT": "#27584c",
                                           "MON": "#6E54FF",
-                                          "MOVR": "#52CCC9",
                                           "POL": "#804EE1",
                                           "ONE": "#00BEEE",
                                           "SBCH": "#74dd54",

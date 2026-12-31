@@ -2405,12 +2405,6 @@ namespace atomic_dex
             case CoinTypeGadget::PLG20:
                 out = construct_url_functor("POL", "POLTEST", "matic_tx_history", "plg20_tx_history", ticker, address);
                 break;
-            case CoinTypeGadget::Moonriver:
-                out = construct_url_functor("MOVR", "MOVRT", "movr_tx_history", "mvr20_tx_history", ticker, address);
-                break;
-            case CoinTypeGadget::Moonbeam:
-                out = construct_url_functor("GLMR", "GLMRT", "glmr_tx_history", "glmr_tx_history", ticker, address);
-                break;
             case CoinTypeGadget::Arbitrum:
                 out = construct_url_functor("ETH-ARB20", "ETHR-ARB20", "arb_tx_history", "arb20_tx_history", ticker, address);
                 break;
