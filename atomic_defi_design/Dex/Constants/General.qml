@@ -223,8 +223,6 @@ QtObject {
                     return "https://plasmascan.to/token/" + coinContractAddress(ticker)
                 case "TAO":
                     return "https://evm.tao.app/token/" + coinContractAddress(ticker)
-                case "ONE":
-                    return "https://explorer.harmony.one/address/" + coinContractAddress(ticker)
                 default:
                     return ""
             }
@@ -713,7 +711,6 @@ QtObject {
         if (ticker === "POL") return !General.isParentCoinNeeded("POL", "PLG-20")
         if (ticker === "AVAX") return !General.isParentCoinNeeded("AVAX", "AVX-20")
         if (ticker === "BNB") return !General.isParentCoinNeeded("BNB", "BEP-20")
-        if (ticker === "ONE") return !General.isParentCoinNeeded("ONE", "HRC-20")
         if (ticker === "QTUM") return !General.isParentCoinNeeded("QTUM", "QRC-20")
         if (ticker === "KCS") return !General.isParentCoinNeeded("KCS", "KRC-20")
         if (ticker === "IRIS") return !General.isParentCoinNeeded("IRIS", "COSMOS")
@@ -756,7 +753,7 @@ QtObject {
     }
 
     function isParentCoin(ticker) {
-        return ["ETH", "ETH-ARB20", "ETH-BASE", "POL", "AVAX", "QTUM", "BNB", "ONE", "KCS", "TRX", "GLEEC", "XDAI", "XDC", "TAO", "FLR", "HYPE", "MNT", "MON", "XPL"].includes(ticker)
+        return ["ETH", "ETH-ARB20", "ETH-BASE", "POL", "AVAX", "QTUM", "BNB", "KCS", "TRX", "GLEEC", "XDAI", "XDC", "TAO", "FLR", "HYPE", "MNT", "MON", "XPL"].includes(ticker)
     }
 
     function getFeesTicker(coin_info) {

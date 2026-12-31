@@ -219,7 +219,6 @@ QtObject {
             case 'PLG-20':            return dark_theme ? colorCoinDark["POL"] : colorCoin["POL"]
             case 'Mantle':            return dark_theme ? colorCoinDark["MNT"] : colorCoin["MNT"]
             case 'Monad':             return dark_theme ? colorCoinDark["MON"] : colorCoin["MON"]
-            case 'HRC-20':            return dark_theme ? colorCoinDark["ONE"] : colorCoin["ONE"]
             case 'SmartBCH':          return dark_theme ? colorCoinDark["SBCH"] : colorCoin["SBCH"]
             case 'Optimism':          return "#BB2100"
             case 'WALLET ONLY':       return dark_theme ? colorCoinDark["WALLET ONLY"] : colorCoin["WALLET ONLY"] 
@@ -266,7 +265,6 @@ QtObject {
             case 'Smart Chain':       return dark_theme ? colorCoinDark["KMD"] : colorCoin["KMD"]
             case 'Polygon':           return dark_theme ? colorCoinDark["POL"] : colorCoin["POL"]
             case 'PLG-20':            return dark_theme ? colorCoinDark["POL"] : colorCoin["POL"]
-            case 'HRC-20':            return dark_theme ? colorCoinDark["ONE"] : colorCoin["ONE"]
             case 'SmartBCH':          return dark_theme ? colorCoinDark["SBCH"] : colorCoin["SBCH"]
             case 'Optimism':          return "#BB2100"
             case 'WALLET ONLY':       return dark_theme ? colorCoinDark["WALLET ONLY"] : colorCoin["WALLET ONLY"] 
@@ -310,7 +308,6 @@ QtObject {
                                           "MNT": "#27584c",
                                           "MON": "#6E54FF",
                                           "POL": "#804EE1",
-                                          "ONE": "#00BEEE",
                                           "SBCH": "#74dd54",
                                           "TAO": "#000000",
                                           "TRX": "#EF002F",
@@ -342,7 +339,6 @@ QtObject {
                                           "MNT": "#27584c",
                                           "MON": "#6E54FF",
                                           "POL": "#804EE1",
-                                          "ONE": "#00BEEE",
                                           "SBCH": "#74dd54",
                                           "TAO": "#000000",
                                           "TRX": "#EF002F",

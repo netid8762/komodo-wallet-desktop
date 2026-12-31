@@ -604,7 +604,6 @@ namespace atomic_dex
                 case CoinType::BEP20:
                 case CoinType::ERC20:
                 case CoinType::GRC20:
-                case CoinType::HRC20:
                 case CoinType::KRC20:
                 case CoinType::PLG20:
                 case CoinType::TRC20:
