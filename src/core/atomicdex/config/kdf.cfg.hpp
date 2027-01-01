@@ -17,6 +17,7 @@
 #pragma once
 
 #include <nlohmann/json.hpp>
+#include <unordered_map>
 #include "atomicdex/utilities/global.utilities.hpp"
 #include "atomicdex/version/version.hpp"
 #include "atomicdex/constants/dex.constants.hpp"
@@ -42,6 +43,8 @@ namespace atomic_dex
         std::string              rpc_password{"atomic_dex_kdf_passphrase"};
         int64_t                  metrics_interval{7200};
         std::string              electrum_server_order{"measured"};
+        std::unordered_map<std::string, std::unordered_map<std::string, std::string>> node_headers
+            {{"rpc.nodeflare.app", {{"User-Agent", gui}}}};
     };
 
     void from_json(const json& j, kdf_config& cfg);
@@ -59,6 +62,8 @@ namespace atomic_dex
         cfg.dbdir                 = j.at("dbdir").get<std::string>();
         cfg.metrics_interval      = j.at("metrics_interval").get<int64_t>();
         cfg.electrum_server_order = j.at("electrum_server_order").get<std::string>();
+        cfg.node_headers          = j.value("node_headers", cfg.node_headers);
+        cfg.node_headers["rpc.nodeflare.app"]["User-Agent"] = cfg.gui;
     }
 
     inline void
@@ -74,6 +79,8 @@ namespace atomic_dex
         j["dbdir"]                 = cfg.dbdir;
         j["metrics_interval"]      = cfg.metrics_interval;
         j["electrum_server_order"] = cfg.electrum_server_order;
+        j["node_headers"]          = cfg.node_headers;
+        j["node_headers"]["rpc.nodeflare.app"]["User-Agent"] = cfg.gui;
         if (not cfg.seednodes.empty())
         {
             j["seednodes"]         = cfg.seednodes;
